@@ -1,0 +1,4 @@
+criterion,flagged,true_positives,false_negatives,false_positives,sensitivity,specificity,ppv,confounded_pairs_flagged
+ic025,35,4,0,31,1.0,0.7832167832167832,0.11428571428571428,7
+prr,17,4,0,13,1.0,0.9090909090909091,0.23529411764705882,4
+ror,35,4,0,31,1.0,0.7832167832167832,0.11428571428571428,7
